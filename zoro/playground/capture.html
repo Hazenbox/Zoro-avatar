@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Zoro: README captures</title>
+    <style>
+      body { margin: 0; background: #1b1d22; color: #ddd; font: 13px system-ui, sans-serif; }
+      canvas { display: block; max-width: 100%; height: auto; }
+      p { padding: 8px 12px; margin: 0; }
+    </style>
+  </head>
+  <body>
+    <!-- Renders the README's animations frame by frame. Run with ZORO_CAPTURE=1 (see tools/capture.md). -->
+    <p id="status">Call runCapture("hero") or runAll() from the console.</p>
+    <canvas id="c"></canvas>
+    <script type="module" src="./capture.ts"></script>
+  </body>
+</html>

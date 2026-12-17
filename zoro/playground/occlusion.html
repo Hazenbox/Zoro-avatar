@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Zoro orb: hand over face</title>
+    <style>
+      body { margin: 0; background: #0e0e12; color: #cfd0d6; font: 13px/1.4 system-ui, sans-serif; }
+      h1 { font-size: 15px; font-weight: 600; margin: 4px 16px; }
+      .row { display: flex; gap: 2px; padding: 0 16px; }
+      figure { margin: 0; text-align: center; }
+      figcaption { opacity: 0.6; font-size: 11px; }
+      canvas { width: 240px; height: 240px; display: block; }
+    </style>
+  </head>
+  <body>
+    <h1>Orb: hand over its face. Each pair: face only | with the hand over it</h1>
+    <div id="sheet"></div>
+    <script type="module" src="./occlusion.ts"></script>
+  </body>
+</html>

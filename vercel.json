@@ -1,0 +1,5 @@
+{
+  "installCommand": "npm --prefix zoro ci",
+  "buildCommand": "npm --prefix zoro run build:playground",
+  "outputDirectory": "zoro/playground-dist"
+}
