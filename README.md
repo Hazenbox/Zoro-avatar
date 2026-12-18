@@ -195,7 +195,7 @@ New states, reactions, wearables and fixes are welcome. Read [CONTRIBUTING](CONT
 - Designed and built by **[Upen](https://www.linkedin.com/in/upen-design/)**.
 - Inspired by coucou's Mochi; no code is shared.
 - The playground's icons are from **[Upen Icons](https://upen.vercel.app/upen-icons)** (© 2026 Upen, Apache-2.0, derived from Google Material Symbols).
-- The playground is set in **Upen Sans**, a modified version of [Inter](https://github.com/rsms/inter) (© The Inter Project Authors), and **[Geist Mono](https://vercel.com/font)** (© Vercel), both under the [SIL Open Font License](zoro/playground/fonts/UpenSans-OFL.txt). The library itself ships no fonts.
+- The playground is set in **Upen Sans**, and **[Geist Mono](https://vercel.com/font)** (© Vercel), both under the [SIL Open Font License](zoro/playground/fonts/UpenSans-OFL.txt). The library itself ships no fonts.
 
 ## Licence
 
