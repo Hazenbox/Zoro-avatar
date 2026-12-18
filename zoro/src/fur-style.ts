@@ -59,12 +59,12 @@ export const FUR_PARAMS = {
   length: {
     label: "Pile length", group: "Groom", kind: "range", min: 0.02, max: 0.14, step: 0.005, unit: "R",
     hint: "How long the hairs are, as a share of its radius.",
-    presets: { plush: 0.098, shaggy: 0.14, silky: 0.08, minky: 0.035, pompom: 0.11 },
+    presets: { plush: 0.06, shaggy: 0.14, silky: 0.08, minky: 0.035, pompom: 0.11 },
   },
   density: {
     label: "Density", group: "Groom", kind: "range", min: 0.5, max: 1.6, step: 0.05, unit: "×",
     hint: "Hairs per area. Denser reads finer and more opaque.",
-    presets: { plush: 0.8, shaggy: 0.6, silky: 1.6, minky: 1.3, pompom: 1.1 },
+    presets: { plush: 0.7, shaggy: 0.6, silky: 1.6, minky: 1.3, pompom: 1.1 },
   },
   flow: {
     label: "Flow", group: "Groom", kind: "choice", min: 0, max: 2, step: 1, options: ["From face", "Downward", "Whorl"],
@@ -74,17 +74,17 @@ export const FUR_PARAMS = {
   spread: {
     label: "Flow spread", group: "Groom", kind: "range", min: 0, max: 45, step: 1, unit: "°",
     hint: "How far single hairs stray from the combed direction.",
-    presets: { plush: 8, shaggy: 28, silky: 10, minky: 6, pompom: 16 },
+    presets: { plush: 11, shaggy: 28, silky: 10, minky: 6, pompom: 16 },
   },
   wave: {
     label: "Wave", group: "Groom", kind: "range", min: 0, max: 1, step: 0.05, unit: "%",
     hint: "A gentle curve along each strand.",
-    presets: { plush: 0.65, shaggy: 0.75, silky: 0.35, minky: 0.1, pompom: 0.25 },
+    presets: { plush: 0.3, shaggy: 0.75, silky: 0.35, minky: 0.1, pompom: 0.25 },
   },
   locks: {
     label: "Locks", group: "Groom", kind: "range", min: 0, max: 1, step: 0.05, unit: "%",
     hint: "How strongly hair gathers into locks, and those into smaller clumps.",
-    presets: { plush: 0.8, shaggy: 1, silky: 0.55, minky: 0.15, pompom: 0.25 },
+    presets: { plush: 0.35, shaggy: 1, silky: 0.55, minky: 0.15, pompom: 0.25 },
   },
   lockSize: {
     label: "Lock size", group: "Groom", kind: "range", min: 0.04, max: 0.16, step: 0.005, unit: "R",
@@ -94,22 +94,22 @@ export const FUR_PARAMS = {
   guard: {
     label: "Guard hairs", group: "Groom", kind: "range", min: 0, max: 1, step: 0.05, unit: "%",
     hint: "A sparse layer of longer, finer strands over the pile: what reads as fluffy.",
-    presets: { plush: 0.3, shaggy: 0.5, silky: 0.35, minky: 0.15, pompom: 0.2 },
+    presets: { plush: 0.8, shaggy: 0.5, silky: 0.35, minky: 0.15, pompom: 0.2 },
   },
   guardLength: {
     label: "Guard length", group: "Groom", kind: "range", min: 1, max: 3, step: 0.05, unit: "×",
     hint: "Guard hairs' length against the pile's.",
-    presets: { plush: 1.25, shaggy: 1.25, silky: 1.15, minky: 1.2, pompom: 1.3 },
+    presets: { plush: 2.25, shaggy: 1.25, silky: 1.15, minky: 1.2, pompom: 1.3 },
   },
   strays: {
     label: "Strays", group: "Edge", kind: "range", min: 0, max: 1, step: 0.05, unit: "%",
     hint: "Loose hairs standing out of its silhouette.",
-    presets: { plush: 0.05, shaggy: 0.15, silky: 0.15, minky: 0.15, pompom: 0.35 },
+    presets: { plush: 0, shaggy: 0.15, silky: 0.15, minky: 0.15, pompom: 0.35 },
   },
   softEdge: {
     label: "Soft edge", group: "Edge", kind: "range", min: 0, max: 1, step: 0.05, unit: "%",
     hint: "How gradually its outline melts into the background.",
-    presets: { plush: 0.25, shaggy: 0.1, silky: 0.4, minky: 0.25, pompom: 0.8 },
+    presets: { plush: 0.3, shaggy: 0.1, silky: 0.4, minky: 0.25, pompom: 0.8 },
   },
   depth: {
     label: "Root depth", group: "Shading", kind: "range", min: 0, max: 1, step: 0.05, unit: "%",
@@ -124,7 +124,7 @@ export const FUR_PARAMS = {
   tips: {
     label: "Light tips", group: "Shading", kind: "range", min: 0, max: 1, step: 0.05, unit: "%",
     hint: "Hair tips paler and more translucent than their roots.",
-    presets: { plush: 0.55, shaggy: 0.45, silky: 0.5, minky: 0.35, pompom: 0.45 },
+    presets: { plush: 0.25, shaggy: 0.45, silky: 0.5, minky: 0.35, pompom: 0.45 },
   },
   sheen: {
     label: "Sheen", group: "Shading", kind: "range", min: 0, max: 1, step: 0.05, unit: "%",
@@ -139,12 +139,12 @@ export const FUR_PARAMS = {
   variation: {
     label: "Colour variation", group: "Shading", kind: "range", min: 0, max: 0.15, step: 0.01, unit: "±",
     hint: "Each strand a touch lighter or darker than its neighbours.",
-    presets: { plush: 0.1, shaggy: 0.12, silky: 0.1, minky: 0.06, pompom: 0.07 },
+    presets: { plush: 0.15, shaggy: 0.12, silky: 0.1, minky: 0.06, pompom: 0.07 },
   },
   keyAngle: {
     label: "Key light", group: "Light", kind: "range", min: -150, max: 150, step: 5, unit: "°",
     hint: "Where the main light comes from, round it: 0 is overhead, 90 the right.",
-    presets: { plush: 40, shaggy: 40, silky: 40, minky: 40, pompom: 40 },
+    presets: { plush: 5, shaggy: 40, silky: 40, minky: 40, pompom: 40 },
   },
   fill: {
     label: "Fill light", group: "Light", kind: "range", min: 0, max: 1, step: 0.05, unit: "%",
@@ -154,12 +154,12 @@ export const FUR_PARAMS = {
   backlight: {
     label: "Back light", group: "Light", kind: "range", min: 0, max: 1, step: 0.05, unit: "%",
     hint: "Light from behind shining through the edge fibres: the glowing halo.",
-    presets: { plush: 0.6, shaggy: 0.5, silky: 0.5, minky: 0.3, pompom: 0.7 },
+    presets: { plush: 0, shaggy: 0.5, silky: 0.5, minky: 0.3, pompom: 0.7 },
   },
   exposure: {
     label: "Exposure", group: "Light", kind: "range", min: 0.6, max: 1.6, step: 0.05, unit: "×",
     hint: "Overall brightness.",
-    presets: { plush: 1.12, shaggy: 1.15, silky: 1, minky: 1, pompom: 1.05 },
+    presets: { plush: 1.3, shaggy: 1.15, silky: 1, minky: 1, pompom: 1.05 },
   },
   filmic: {
     label: "Filmic tone", group: "Light", kind: "toggle", min: 0, max: 1, step: 1,
@@ -169,17 +169,17 @@ export const FUR_PARAMS = {
   curl: {
     label: "Curl", group: "Groom", kind: "range", min: 0, max: 1, step: 0.05, unit: "%",
     hint: "How much the long strands kink and curl along their length.",
-    presets: { plush: 0.6, shaggy: 1, silky: 0, minky: 0, pompom: 0 },
+    presets: { plush: 0.3, shaggy: 1, silky: 0, minky: 0, pompom: 0 },
   },
   thickness: {
     label: "Strand thickness", group: "Groom", kind: "range", min: 1, max: 14, step: 0.25, unit: "×",
     hint: "How thick the long strands are: fine hair at 1, yarn-like shag toward 14.",
-    presets: { plush: 10, shaggy: 8, silky: 1, minky: 1, pompom: 1 },
+    presets: { plush: 4.25, shaggy: 8, silky: 1, minky: 1, pompom: 1 },
   },
   lockShade: {
     label: "Lock shade", group: "Shading", kind: "range", min: 0, max: 1, step: 0.05, unit: "%",
     hint: "How deep the creases between locks fall and how bright their crests catch: a shag's clumps read from afar.",
-    presets: { plush: 0.4, shaggy: 0.8, silky: 0.3, minky: 0.3, pompom: 0.3 },
+    presets: { plush: 0.3, shaggy: 0.8, silky: 0.3, minky: 0.3, pompom: 0.3 },
   },
 } satisfies Record<string, Spec>;
 
